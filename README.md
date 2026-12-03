@@ -10,7 +10,7 @@ This boilerplate serves as an example of what is possible to achieve with AEM Ed
 - KV store usage (KVStore)
 - Logging
 - Log Tailing
-
+ 
 Functions source code can be found under `./src`, tests can be found under `./test` and are executable through `mocha`.
 The service configuration is defined in `config/edgeFunctions.yaml` and CDN routing in `config/cdn.yaml`.
 
