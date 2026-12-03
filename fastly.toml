@@ -19,6 +19,8 @@ service_id = ""
   [local_server.backends]
     [local_server.backends.open-meteo]
       url = "https://api.open-meteo.com"
+    [local_server.backends.fake-json-api]
+      url = "https://fake-json-api.mock.beeceptor.com"
 
   [local_server.config_stores]
     [local_server.config_stores.config_default]
